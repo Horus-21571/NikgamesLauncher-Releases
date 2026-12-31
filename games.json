@@ -1,0 +1,19 @@
+[
+  {
+    "id": "cashes",
+    "title": "Cashes",
+    "exe": "Cashes.exe",
+    "repo": "Horus-21571/NikgamesLauncher-Releases",
+    "logo": "cashes.png",
+    "status_ru": "В разработке • Закрытая бета",
+    "status_en": "In development • Closed Beta",
+    "genre_ru": "Симулятор • Мультиплеер",
+    "genre_en": "Simulator • Multiplayer",
+    "year": "2026",
+    "desc_ru": "Коммерческий проект Nikgames Studio. Доступ к закрытой бете распространяется через лаунчер. Следите за обновлениями и патчноутами во вкладке «Новости».",
+    "desc_en": "Commercial project by Nikgames Studio. Closed beta access is distributed via the launcher. Follow updates and patch notes in the «News» tab.",
+    "copyright": "© 2026 Nikgames Studio",
+    "author": "Programm by Horus",
+    "accent": "#5B6CFF"
+  }
+]
